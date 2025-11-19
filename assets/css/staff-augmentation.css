@@ -1,0 +1,689 @@
+.staff-augmentation .subtitle{
+    font-size: 20px;
+    font-weight: 600;
+    color: #D091FF;
+    text-align: start;
+}
+.is-u-laundry.staff-augmentation .main-banner .banner-wrapper .u-title{
+    margin-top: unset;
+    max-width: 495.84px;
+}
+.services.mad.digital-marketing.staff-augmentation .main-banner .service-row .banner-wrapper .u-title h1{
+    font-size: 50px;
+}
+.fitness.staff-augmentation .main-banner .banner-wrapper .u-p-action{
+    margin: 52px 0 0 0;
+}
+
+.fitness.staff-augmentation .main-banner .banner-wrapper .u-p-action a{
+    font-size: 12px;
+    font-weight: 600;
+    max-width: 230px;
+    width: 100%;
+    height: 34px;
+    padding: 8px 0;
+}
+
+/* process wrapper */
+.staff-augmentation .process--wrapper .wrapper{
+    padding-left: 74px;
+}
+.staff-augmentation .process--wrapper .heading{
+    max-width: 100%;
+    margin-bottom: 38px;
+}
+.staff-augmentation .process--wrapper .wrapper .heading h3{
+    padding: 0;
+    max-width: 499px;
+    font-size: 48px;
+    font-weight: 600;
+}
+
+.staff-augmentation .process--wrapper .paragraph{
+    max-width: 584px;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* process wrapper 2 */
+.staff-augmentation .process--wrapper .content-wrapper{
+    padding-left: 160px;
+}
+.staff-augmentation .process--wrapper .content-wrapper .heading{
+    max-width: 100%;
+    margin-bottom: 46px;
+}
+.staff-augmentation .process--wrapper .content-wrapper .heading h3{
+    padding: 0;
+    max-width: 499px;
+    font-size: 48px;
+    font-weight: 600;
+}
+.staff-augmentation .process--wrapper .content-wrapper .sub-heading{
+    max-width: 100%;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 120%;
+    margin-bottom: 15px;
+}
+.staff-augmentation .process--wrapper .content-wrapper .description{
+    max-width: 100%;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+    opacity: 0.5;
+    margin-bottom: 20px;
+}
+
+/* development service */
+.staff-augmentation .development-service{
+    padding: 160px 0;
+}
+.staff-augmentation .development-service .ds-content{
+    max-width: 500px;
+}
+
+.staff-augmentation .development-service .ds-content h3{
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 125%;
+}
+.staff-augmentation .development-service .ds-content p{
+    margin: 45px 0 44px;
+}
+.staff-augmentation .development-service .ds-content .b-points{
+    max-width: 500px;
+    margin-bottom: 45px;
+}
+.staff-augmentation .development-service .ds-content .b-points ul li{
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 125%;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.staff-augmentation .development-service .ds-banner{
+    max-width: 519.02px;
+    height: 476.87px;
+}
+
+/* stepper-wrapper */
+.staff-augmentation .stepper-wrapper .banner{
+    max-width: 707px;
+    
+}
+.staff-augmentation .stepper-wrapper .banner img{
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.staff-augmentation .stepper-wrapper .stepper{
+    padding: unset;
+    margin-top: 37px;
+}
+
+.staff-augmentation .stepper-wrapper .stepper .step{
+    margin-bottom: 40px;
+}
+
+/* development service 2 */
+.mvp.staff-augmentation .development-service.scale-team .ds-content .u-p-action.rs{
+    max-width: 263px !important;
+}
+
+/*  */
+.is-u-laundry.careers.services.ai.chatbot.consult.automation.ios.android.hybrid.flutter.enterprise.staff-augmentation .fitness-structure.salon-covers.adc.kdc.con{
+    background-image: url(../images/product-images/staff-augmentation/banner-5.webp) !important;
+}
+.staff-augmentation .fitness.salon .context-title{
+    font-size: 48px;
+}
+.staff-augmentation .fitness-structure .box-content-wrapper{
+    row-gap: 19px;
+}
+.staff-augmentation .fitness-structure .box-content-wrapper .box{
+    width: 20%;
+    padding: 0;
+}
+.salon.staff-augmentation .fitness-structure .fitness-box{
+    padding: 0 16px;
+    min-height: unset;
+    max-width: 223.29px;
+    height: 262px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+
+.staff-augmentation .fitness-structure .fitness-box h4{
+    font-size: 18px;
+    line-height: 120%;
+    text-align: center;
+}
+
+/* dream-team */
+.staff-augmentation .dream-team{
+    padding: 132px 160px 160px;
+    background-color: #1C1F22;
+}
+.staff-augmentation .dream-team .heading{
+    max-width: 100%;
+    margin-bottom: 86px;
+}
+.staff-augmentation .dream-team .heading h3{
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 125%;
+    color: #ffffff;
+    text-align: center;
+    margin: auto;
+    max-width: 596px;
+}
+
+/* for checkbox buttons */
+.staff-augmentation .dream-team .fields{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 40px;
+}
+.staff-augmentation .dream-team .fields .dream-team-option{
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 6px 8px;
+}
+.staff-augmentation .dream-team .fields .dream-team-option input{
+    display: none;
+}
+.staff-augmentation .dream-team .fields .dream-team-option span{
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 120%;
+    color: #ffffff;
+}
+
+/* for button active class  */
+.staff-augmentation .dream-team .fields .dream-team-option.active{
+    background-color: #D091FF;
+    border: none;
+}
+
+/* field-form-wrapper */
+.staff-augmentation .field-form-wrapper{
+    background-color: #000;
+    min-height: 0px;
+    max-height: 392px;
+    border-radius: 20px;
+    padding: 24px 10px 20px 15px;
+    overflow: auto;
+}
+.staff-augmentation .field-form-wrapper .field-description{
+    background-color: #41474E;
+    border-radius: 10px;
+    height: 198px;
+    padding: 37px 20px 37px 34px;
+    margin-bottom: 20px;
+}
+
+/* field description content */
+.staff-augmentation .field-form-wrapper .field-description .heading-and-crossBtn{
+    display: flex;
+    justify-content: space-between;
+}
+
+.staff-augmentation .field-form-wrapper .field-description .heading-and-crossBtn .sub-heading{
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    line-height: 135.4%;
+}
+
+.staff-augmentation .field-form-wrapper .field-description .heading-and-crossBtn .btn-close{
+    filter: invert(1);
+    opacity: 1;
+}
+
+/* dropdown */
+.staff-augmentation .field-form-wrapper .field-description .dropdown-field{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 75px;
+}
+
+.staff-augmentation .field-form-wrapper .field-description .dropdown-field .select-box{
+    display: flex;
+    justify-content: space-between;
+    max-width: 236.76px;
+    width: 100%;
+    position: relative;
+}
+.staff-augmentation .field-form-wrapper .field-description .dropdown-field .select-box select{
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid grey;
+    color: #ffffff;
+    width: 100%;
+    appearance: none;
+}
+.staff-augmentation .field-form-wrapper .field-description .dropdown-field .select-box select option{
+    background-color: #41474E;
+    color: #ffffff;
+}
+
+/* for scroll bar */
+.staff-augmentation .field-form-wrapper::-webkit-scrollbar {
+  width: 4px;
+}
+
+.staff-augmentation .field-form-wrapper::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px #8b8d8f; 
+  border-radius: 10px;
+}
+
+.staff-augmentation .field-form-wrapper::-webkit-scrollbar-thumb {
+    background: #D091FF;
+    border-radius: 10px;
+}
+
+/* for submit button */
+.mvp.staff-augmentation .dream-team .u-p-action.rs{
+    max-width: 100%;
+    display: flex;
+    justify-content: end;
+    margin: 40px 0 38px;
+}
+.mvp.staff-augmentation .dream-team .u-p-action.rs a{
+    max-width: 129.92px;
+}
+
+.staff-augmentation .dream-team .form-content-wrapper{
+    border-bottom: 1px solid white;
+}
+
+/* dropdown arror by after */
+.staff-augmentation .field-form-wrapper .field-description .dropdown-field .select-box::after{
+    content: "";
+    width: 24px;
+    height: 24px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-image: url(../images/product-images/staff-augmentation/drop-arrow.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+/* field description btn submission */
+.mvp.staff-augmentation .dream-team .u-p-action.rs .field-des-sub-btn{
+    display: block; 
+    max-width: 129.92px;
+    width: 100%;
+    font-size: 12px;
+    color: #1c1f22;
+    font-weight: 600;
+    line-height: normal;
+    text-align: center;
+    background: #D091FF;
+    border-radius: 50px;
+    height: 34px;
+    padding: 6px 0;
+    border: none;
+    text-transform: capitalize;
+}
+
+/* MODAL OF DREAM TECH TEAM */
+.staff-augmentation .contact-popup .karachi .lahore{
+    background-color: #000;
+}
+.staff-augmentation .contact-popup .islamabad .contact-wrapper .main-row-wrapper .column-wrapper-2{
+    padding: unset;
+    padding-right: calc(var(--bs-gutter-x) * .5);
+    padding-left: calc(var(--bs-gutter-x) * .5);
+}
+.staff-augmentation .contact-popup .islamabad .contact-wrapper .main-row-wrapper .column-wrapper-2 .contact-form{
+    width: 100%;
+}
+.staff-augmentation .contact-popup .contact-wrapper .contact-form .heading h3{
+    margin: 0 auto 39px;
+    font-size: 40px;
+    font-weight: 600;
+    max-width: 596px;
+    color: #ffffff;
+}
+
+.staff-augmentation .contact-popup form .form-group textarea, .staff-augmentation .contact-popup form .form-group input{
+    border-bottom: 1px solid #757171;
+    background-color: transparent;
+}
+.staff-augmentation .contact-popup form .form-group textarea::placeholder{
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 135.4%;
+ }
+.staff-augmentation .contact-popup form .form-group input::placeholder{
+    color: #757171;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 125%;
+}
+.services.staff-augmentation .contact-wrapper .contact-form .form-control{
+    color: #ffffff;
+}
+ /* dream team modal btn  */
+.services.staff-augmentation .contact-wrapper .contact-form .form-group .submit-form{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    border-bottom: 1px solid white;
+    padding-bottom: 40px;
+}
+.services.staff-augmentation .contact-wrapper .contact-form .form-group .btn-submit.bk-btn{
+    background: black;
+    color: #ffffff;
+    width: 129.92px;
+    border: 1px solid white;
+}
+.services.staff-augmentation .contact-wrapper .contact-form .form-group .btn-submit{
+    width: 129.92px;
+    font-size: 14px;
+}
+
+.staff-augmentation .contact-popup form .form-group .requirement-subheading{
+    color: #757171;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 125%;
+    text-align: start;
+    margin-bottom: 22px;
+}
+
+/* communication-dropdown */
+
+.staff-augmentation .communication-dropdown{
+    position: relative;
+}
+.staff-augmentation .communication-dropdown::after{
+    content: "";
+    width: 24px;
+    height: 24px;
+    position: absolute;
+    top: 6px;
+    right: 5px;
+    background-image: url(../images/product-images/staff-augmentation/drop-arrow.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.staff-augmentation .contact-wrapper .contact-form .form-group .communication-dropdown .form-control{
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #757171;
+    color: #ffffff;
+}
+.staff-augmentation .contact-wrapper .contact-form .form-group .communication-dropdown option{
+    background-color: #000;
+}
+
+
+/* ==================================================== */
+/* ===================  RESPONSIVE  =================== */
+/* ==================================================== */
+
+@media screen and (max-width: 1439.98px){
+    .staff-augmentation .process--wrapper .content-wrapper{
+        padding-left: unset;
+        padding: 0px 20px 0 100px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+    }
+    .staff-augmentation .process--wrapper .content-wrapper .heading{
+        margin-bottom: 35px;
+    }
+    .staff-augmentation .process--wrapper .content-wrapper .heading h3{
+        font-size: 40px;
+    }
+    .staff-augmentation .process--wrapper .content-wrapper .sub-heading{
+        margin-bottom: 10px;
+    }
+    .staff-augmentation .process--wrapper .content-wrapper .description{
+        margin-bottom: 15px;
+    }
+    .staff-augmentation .stepper-content-wrapper{
+        padding: 30px;
+    }
+    .staff-augmentation .stepper-wrapper h2{
+        font-size: 32px;
+        margin-bottom: 0;
+    }
+    .staff-augmentation .stepper-wrapper .stepper{
+        margin-top: 25px;
+    }
+    .staff-augmentation .stepper-wrapper .stepper .step{
+        margin-bottom: 25px;
+    } 
+    .staff-augmentation .dream-team{
+        padding: 132px 120px 160px;
+    }
+    .staff-augmentation .field-form-wrapper .field-description .dropdown-field{
+        margin-top: 65px;
+        gap: 10px;
+    }
+}
+
+@media screen and (max-width: 1259.98px){
+    .services.mad.digital-marketing.staff-augmentation .main-banner .service-row .banner-wrapper .u-title h1{
+        font-size: 40px;
+    }
+    .staff-augmentation .subtitle{
+        font-size: 18px;
+    }
+    .staff-augmentation .process--wrapper .wrapper{
+        padding-left: unset;
+        padding: 0 50px
+    }
+    .staff-augmentation .process--wrapper .wrapper .heading h3{
+        font-size: 40px;
+    }
+    .staff-augmentation .process--wrapper .paragraph{
+        font-size: 16px;
+    }
+    .staff-augmentation .process--wrapper .content-wrapper{
+        padding-left: unset;
+        padding: 20px 20px 0 60px;
+    }
+    .staff-augmentation .process--wrapper .content-wrapper .heading{
+        margin-bottom: 20px;
+    }
+    .staff-augmentation .process--wrapper .content-wrapper .heading h3{
+        font-size: 30px;
+    }
+    .staff-augmentation .process--wrapper .content-wrapper .sub-heading{
+        margin-bottom: 6px;
+    }
+    .staff-augmentation .process--wrapper .content-wrapper .description{
+        margin-bottom: 10px;
+    }
+    .staff-augmentation .development-service{
+        padding: 100px 60px;
+    }
+    .staff-augmentation .development-service .ds-content h3{
+        font-size: 33px;
+    }
+    .development-service .ds-content p{
+        font-size: 16px;
+    }
+    .staff-augmentation .development-service .ds-content .b-points ul li{
+        font-size: 14px;
+    }
+    .staff-augmentation .stepper-content-wrapper{
+        padding: 0 20px;
+    }
+    .staff-augmentation .stepper-wrapper .stepper{
+        margin-top: 20px;
+    }
+    .staff-augmentation .stepper-wrapper h2{
+        font-size: 28px;
+    }
+    .staff-augmentation .stepper-wrapper .stepper .step{
+        margin-bottom: 15px;
+    }
+    .staff-augmentation .stepper-wrapper .stepper .step .step-content h5{
+        font-size: 18px;
+        margin-bottom: 0;
+    }
+    .staff-augmentation .stepper-wrapper .stepper .step .step-content p{
+        font-size: 14px;
+    }
+    .staff-augmentation .fitness-structure .box-content-wrapper .box{
+        width: 25%;
+    }
+    
+    
+}
+
+@media screen and (max-width: 1023.98px){
+    .is-u-laundry.staff-augmentation .main-banner .banner-wrapper .u-title{
+        max-width: 100%;
+    }
+    .staff-augmentation .subtitle{
+        text-align: center;
+        margin-bottom: 12px;
+    }
+    .staff-augmentation .process--wrapper .process-wrapper-content{
+        width: 100%;
+    }
+    .staff-augmentation .process--wrapper .wrapper .heading h3{
+        max-width: 100%;
+        text-align: center;
+    }
+    .staff-augmentation .process--wrapper .paragraph{
+        max-width: 100%;
+        text-align: center;
+    }
+    .staff-augmentation .process--wrapper .process-wrapper-content-two{
+        width: 100%;
+    }
+    .staff-augmentation .development-service .ds-content h3{
+        text-align: start;
+        font-size: 28px;
+    }
+    .staff-augmentation .development-service .ds-content p{
+        margin: 31px 0 30px;
+        text-align: start;
+    }
+    .staff-augmentation .development-service .ds-content .b-points{
+        margin-bottom: 30px;
+    }
+    
+    .mvp.ai.chatbot.staff-augmentation .development-service .ds-content .u-p-action.rs{
+        margin: unset;
+    }
+    .staff-augmentation .stepper-wrapper .col-lg-6{
+        width: 100%;
+    }
+    .staff-augmentation .stepper-wrapper .banner{
+        max-width: 100%;
+    }
+    .staff-augmentation .stepper-content-wrapper{
+        padding: 30px;
+    }
+    .staff-augmentation .stepper-wrapper .stepper .step{
+        margin-bottom: 30px;
+    }
+    .mvp.ai.chatbot.staff-augmentation .development-service.scale-team .ds-content .u-p-action.rs a{
+        height: 100%;
+    }
+}
+
+@media screen and (max-width: 991.98px){
+    .staff-augmentation .development-service .ds-content{
+        max-width: 650px;
+    }
+    .staff-augmentation .fitness-structure .box-content-wrapper .box{
+        width: 33%;
+    }
+    .staff-augmentation .field-form-wrapper .field-description .dropdown-field .select-box select{
+        font-size: 12px;
+    }
+    .staff-augmentation .field-form-wrapper .field-description .dropdown-field .select-box select option{
+        font-size: 12px;
+    }
+    .staff-augmentation .field-form-wrapper .field-description .dropdown-field .select-box::after{
+        top: -4px;
+    }
+    .staff-augmentation .dream-team .heading{
+        margin-bottom: 60px;
+    }
+    .staff-augmentation .dream-team .heading h3{
+        font-size: 32px;
+    }
+}
+
+@media screen and (max-width: 767.98px){
+    .staff-augmentation .stepper-wrapper .stepper .step-number .circle{
+        margin-bottom: 0;
+    }
+    .staff-augmentation .stepper-wrapper .stepper .step{
+        margin-bottom: 20px;
+    }
+    .staff-augmentation .fitness-structure .box-content-wrapper .box{
+        width: 50%;
+    }
+    
+    .staff-augmentation .dream-team{
+        padding: 132px 40px 160px;
+    }
+    .staff-augmentation .field-form-wrapper .field-description{
+        padding: 30px 20px;
+    }
+    .staff-augmentation .field-form-wrapper .field-description .dropdown-field{
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+    .staff-augmentation .field-form-wrapper .field-description .dropdown-field .select-box{
+        max-width: unset;
+        width: 100%;
+    }
+    .staff-augmentation .field-form-wrapper .field-description .heading-and-crossBtn .sub-heading{
+        font-size: 14px;
+    }
+    
+    
+}
+
+@media screen and (max-width: 575.98px){
+    .services.mad.digital-marketing.staff-augmentation .main-banner .service-row .banner-wrapper .u-title h1{
+        font-size: 32px;
+    }
+    .staff-augmentation .subtitle{
+        font-size: 16px;
+    }
+    .staff-augmentation .development-service .ds-content p{
+        font-size: 14px;
+    } 
+    .staff-augmentation .process--wrapper .wrapper .heading h3{
+        font-size: 30px;
+    }   
+    .staff-augmentation .development-service{
+        padding: 80px 40px;
+    }
+    .staff-augmentation .development-service .ds-banner{
+        height: auto;
+    }
+    .staff-augmentation .fitness-structure .box-content-wrapper .box{
+        width: 100%;
+    }   
+    .salon.staff-augmentation .fitness-structure .fitness-box{
+        max-width: 100%;
+        margin: auto 20px;
+    }
+    .staff-augmentation .dream-team{
+        padding: 132px 20px 160px;
+    }
+}

@@ -1,0 +1,1333 @@
+/* =============== CONTACT PAGE  =============== */
+
+.contact-sales-form-wrapper {
+    background-image: url("../images/product-images/contact/contact-bg.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 100px 0;
+}
+
+.contact-sales-form-wrapper .row .wrapper {
+    max-width: 476px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-sales-form-wrapper .row .content-wrapper {
+    margin-bottom: 33px;
+}
+
+.contact-sales-form-wrapper .row .content-wrapper .main-heading {
+    font-size: 55px;
+    font-weight: 600;
+    line-height: 125%;
+    max-width: 452px;
+    color: #1C1F22;
+    margin-bottom: 34px;
+}
+
+.contact-sales-form-wrapper .row .content-wrapper .paragraph {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 125%;
+    max-width: 405px;
+    color: #1C1F22;
+    margin-bottom: 42px;
+}
+
+.contact-sales-form-wrapper .row .content-wrapper .title {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 125%;
+    max-width: 230px;
+    color: #1C1F22;
+}
+
+.contact-sales-form-wrapper .wrapper .clientstel {
+    max-width: 476px;
+}
+
+.contact-sales-form-wrapper .wrapper .clientstel .client-logo {
+    height: 46px;
+    flex: auto;
+    width: 20%;
+}
+
+.contact-sales-form-wrapper .wrapper .clientstel .client-logo img {
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+.contact-sales-form-wrapper .client-mode {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+/* =============== */
+
+.contact-sales-form-wrapper .form-wrapper {
+    border: 2px solid black;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    max-width: 546px;
+}
+
+.contact-sales-form-wrapper .form-wrapper .contact-form {
+    padding: 38px 39px;
+    width: 100%;
+}
+
+
+
+.contact-sales-form-wrapper .form-wrapper label {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 125%;
+    color: #1C1F22;
+}
+
+.contact-sales-form-wrapper .form-wrapper input {
+    width: 100%;
+    border-radius: 18px;
+    border: 1px solid #1c1f2278;
+    outline: none;
+    padding: 5px;
+    margin: 10px 0;
+    text-indent: 8px;
+    font-size: 12px;
+    color: #1C1F22;
+    line-height: normal;
+    background: none;
+}
+
+.contact-sales-form-wrapper .form-wrapper textarea {
+    border: 1px solid rgba(28, 31, 34, 0.47);
+    min-height: 219px;
+    border-radius: 18px;
+    background: none;
+    text-indent: 8px;
+    padding: 8px;
+    font-size: 12px;
+}
+
+
+.contact-sales-form-wrapper .form-wrapper input[type=submit] {
+    background-color: #D091FF;
+    border: none;
+    max-width: 468px;
+    height: 34px;
+    margin: unset;
+    margin-top: 19px;
+    font-weight: 600;
+}
+
+
+
+
+.is-contact-page.story .contact-us-form-wrapper  .contact-form {
+    margin-top: 20px;
+}
+
+
+
+
+/* =============== CONTACT POPUP PAGE  =============== */
+
+
+/* ===== FOR IMAGE SIDE ===== */
+
+.contact-popup .contact-wrapper .contact-content {
+    background-image: url(../images/product-images/contact-popup/background.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    height: 628px;
+    width: 100%;
+    padding: 40px 70px 109px 25px;
+}
+
+.contact-popup .modal-content {
+    margin-top: 85px;
+    border-radius: 20px;
+}
+
+.contact-popup .modal-content .modal-header {
+    border-bottom: unset;
+}
+
+.contact-popup .modal-content .modal-header .btn-close {
+    background-color: #909090;
+    border-radius: 50%;
+    transform: translate(35px, -35px);
+    opacity: 1;
+    width: 55.37px;
+    height: 54.1px;
+    padding: 0;
+    filter: invert(1);
+}
+
+.contact-popup .contact-wrapper .main-row-wrapper {
+    margin: unset;
+    margin-bottom: 65px;
+}
+
+
+.contact-popup .contact-wrapper .contact-content .contact-heading h1 {
+    color: #ffffff;
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 125%;
+    max-width: 392px;
+}
+
+.contact-popup .contact-wrapper .contact-content .contact-description {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-popup .contact-wrapper .contact-content .contact-description .group-content .icon {
+    max-width: 18px;
+}
+
+.contact-popup .contact-wrapper .contact-content .contact-description .group-content .icon img {
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.contact-popup .contact-wrapper .contact-content .contact-description p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 125%;
+}
+
+
+/* ===== FOR FORM SIDE =====  */
+.is-contact-page.contact-popup .contact-wrapper .contact-form .heading h3 {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 125%;
+    color: #1C1F22;
+    max-width: 429px;
+    margin-bottom: 59px;
+}
+
+.is-contact-page.contact-popup form .m-b {
+    margin-bottom: 50px;
+}
+
+.is-contact-page.contact-popup form .form-group input {
+    color: #000;
+    border: 0;
+    border-bottom: 1px solid black;
+    border-radius: 0;
+    padding: 0 0 11px 0;
+    outline: 0;
+    box-shadow: unset;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+    opacity: 1;
+}
+
+
+.is-contact-page.contact-popup form .form-group textarea {
+    color: #000;
+    border: 0;
+    border-bottom: 1px solid black;
+    border-radius: 0;
+    padding: 0 0 11px 0;
+    outline: 0;
+    box-shadow: unset;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+}
+
+
+/* for placeholder color */
+.is-contact-page.contact-popup form .form-group input::placeholder {
+    color: black;
+}
+
+.is-contact-page.contact-popup form .form-group textarea::placeholder {
+    color: black;
+}
+
+
+.is-contact-page.contact-popup form .submit-form .btn-submit {
+    height: 34px;
+    max-width: 149px;
+    border-radius: 20px;
+    background-color: #D091FF;
+    color: #000;
+    color: #1C1F22;
+    text-align: center;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    text-transform: capitalize;
+    border: 0;
+}
+
+.contact-popup .launch-modal-btn {
+    margin-top: 65px;
+}
+
+
+/* ================= CONTACT-US-PAGE ============== */
+.contact-us-form-wrapper {
+    padding: 100px 0;
+}
+
+.contact-us-form-wrapper .row .wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-us-form-wrapper .counter-wrapper .timer-wrap .time-col-4 .digits {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 120%;
+    max-width: 102px;
+}
+
+.contact-us-form-wrapper .counter-wrapper .timer-wrap .time-col-4 .time-title {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 120%;
+    color: gray;
+    text-align: start;
+    max-width: 169px;
+    display: block;
+}
+
+/* ===== NEW WORK ADDED ===== */
+.story .contact-us-form-wrapper .contact-sales-form-wrapper{
+    padding: 0;
+    background: unset;
+}
+
+/* owl carousel slider */
+
+.contact-us-form-wrapper .slider {
+    max-width: 100%;
+}
+
+.contact-us-form-wrapper .slider .item {
+    display: flex;
+    flex-direction: column;
+    gap: 29px;
+}
+
+
+.contact-us-form-wrapper .slider .content-wrapper .commas {
+    max-width: 62px;
+    height: 62px;
+    margin-bottom: 31px;
+}
+
+.contact-us-form-wrapper .slider .content-wrapper .commas img {
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.contact-us-form-wrapper .slider .content-wrapper .rating-star {
+    max-width: 140px;
+    height: 24px;
+    margin-bottom: 15px;
+}
+
+.contact-us-form-wrapper .slider .content-wrapper .rating-star img {
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.contact-us-form-wrapper .slider .content-wrapper .paragraph {
+    width: 100%;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 146%;
+}
+
+.contact-us-form-wrapper .slider .owl-dots .owl-dot span {
+    width: 15px;
+    height: 5px;
+    background: #d091ff;
+}
+
+.contact-us-form-wrapper .slider .owl-dots .owl-dot.active span {
+    width: 50px;
+    background: #000000;
+}
+
+.owl-theme .owl-nav.disabled+.owl-dots {
+    transform: translateY(35px);
+}
+
+.contact-us-form-wrapper .profile-details {
+    border-top: 2px solid;
+    border-top-color: #EED7FF;
+    padding-top: 29px;
+}
+
+.contact-us-form-wrapper .profile-details .icon {
+    max-width: 50px;
+    height: 50px;
+}
+
+.contact-us-form-wrapper .profile-details .icon img {
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.contact-us-form-wrapper .profile-details .profile-about .name {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 125%;
+    max-width: 92px;
+}
+
+.contact-us-form-wrapper .profile-details .profile-about .designation {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 125%;
+    max-width: 190px;
+    color: grey;
+}
+
+
+/* =============== */
+
+.contact-us-form-wrapper .form-wrapper {
+    border: 2px solid black;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    max-width: 546px;
+}
+
+.contact-us-form-wrapper .form-wrapper .contact-form {
+    padding: 38px 39px;
+    width: 100%;
+}
+
+
+.contact-us-form-wrapper .form-wrapper label {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 125%;
+    color: #1C1F22;
+}
+
+.contact-us-form-wrapper .form-wrapper input {
+    width: 100%;
+    border-radius: 18px;
+    border: 1px solid #1c1f2278;
+    outline: none;
+    padding: 5px;
+    margin: 10px 0;
+    text-indent: 8px;
+    font-size: 12px;
+    color: #1C1F22;
+    line-height: normal;
+    background: none;
+}
+
+.contact-us-form-wrapper .form-wrapper textarea {
+    border: 1px solid rgba(28, 31, 34, 0.47);
+    min-height: 219px;
+    border-radius: 18px;
+    background: none;
+    text-indent: 8px;
+    padding: 8px;
+    font-size: 12px;
+}
+
+
+.contact-us-form-wrapper .form-wrapper input[type=submit] {
+    background-color: #D091FF;
+    border: none;
+    max-width: 468px;
+    height: 34px;
+    margin: unset;
+    margin-top: 19px;
+}
+
+
+
+/* ============== SEO PAGE =============== */
+
+.is-u-laundry.solutions.careers.services.mad.salon.mvp.fitness.ai.chatbot.consult.automation.ios.android.hybrid.flutter.enterprise.seo .main-banner {
+    background-image: url("../images/product-images/seo/banner-1.webp");
+}
+
+
+.is-u-laundry.careers.services.ai.chatbot.consult.automation.ios.android.hybrid.flutter.enterprise.seo .fitness-structure.salon-covers.adc.kdc.con {
+    background-image: url("../images/product-images/seo/banner-3.webp") !important;
+}
+
+
+.seo .tools-wrapper .container-wrapper {
+    max-width: 1315px;
+    margin: auto;
+}
+
+.seo .development-service .ds-content p {
+    color: grey;
+}
+
+.seo .tools-wrapper .seo-icon-link {
+    display: block;
+}
+
+.seo .tools-wrapper .seo-icon {
+    max-width: 180px;
+    height: 80px;
+    margin: auto;
+}
+
+.seo .tools-wrapper .seo-icon img {
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.mvp.seo .process--wrapper .row .process--slider .owl-process .item .process-description {
+    color: black;
+    opacity: 0.5;
+}
+
+
+.salon.seo .fitness-structure .fitness-box {
+    max-width: 351.19px;
+    margin: auto;
+}
+
+.seo .owl-theme .owl-nav.disabled+.owl-dots {
+    transform: translateY(0);
+}
+
+
+/* ================= SEM PAGE ================= */
+
+.is-u-laundry.solutions.careers.services.mad.salon.mvp.fitness.ai.chatbot.consult.automation.ios.android.hybrid.flutter.enterprise.seo.sem .main-banner {
+    background-image: url("../images/product-images/sem/main-banner.webp");
+}
+
+
+.is-u-laundry.careers.services.ai.chatbot.consult.automation.ios.android.hybrid.flutter.enterprise.seo.sem .fitness-structure.salon-covers.adc.kdc.con {
+    background-image: url("../images/product-images/sem/banner-3.webp") !important;
+}
+
+
+/* =============== SMM PAGE ============== */
+.is-u-laundry.solutions.careers.services.mad.salon.mvp.fitness.ai.chatbot.consult.automation.ios.android.hybrid.flutter.enterprise.seo.sem.smm .main-banner {
+    background-image: url("../images/product-images/smm/main-banner.webp");
+}
+
+
+.is-u-laundry.careers.services.ai.chatbot.consult.automation.ios.android.hybrid.flutter.enterprise.seo.sem.smm .fitness-structure.salon-covers.adc.kdc.con {
+    background-image: url("../images/product-images/smm/banner-3.webp") !important;
+}
+
+
+/* ========= CONTENT WRITING PAGE ======== */
+
+.is-u-laundry.solutions.careers.services.mad.salon.mvp.fitness.ai.chatbot.consult.automation.ios.android.hybrid.flutter.enterprise.seo.sem.smm.content-writing .main-banner {
+    background-image: url("../images/product-images/content-writing/main-banner.webp") !important;
+}
+
+
+.is-u-laundry.careers.services.ai.chatbot.consult.automation.ios.android.hybrid.flutter.enterprise.seo.sem.smm.content-writing .fitness-structure.salon-covers.adc.kdc.con {
+    background-image: url("../images/product-images/content-writing/banner-3.webp") !important;
+}
+
+
+
+
+/* ========= DIGITAL MARKETING PAGE ======== */
+
+.is-u-laundry.careers.services.ai.chatbot.consult.automation.ios.android.hybrid.flutter.enterprise.mad.digital-marketing .main-banner {
+    background-image: none;
+}
+
+.is-u-laundry.careers.services.digital-marketing .main-banner .service---art {
+    transform: translateY(135px);
+    z-index: 111;
+    opacity: 0.6;
+}
+
+.fitness-structure .fitness-box p {
+    min-height: unset;
+}
+
+/* over all page contact button */
+
+.digital-marketing .u-p-action.rs {
+    max-width: 150px;
+    margin: auto;
+}
+
+.digital-marketing .u-p-action.rs a {
+    display: block;
+    width: 100%;
+    font-size: 12px;
+    color: #1c1f22;
+    font-weight: 600;
+    line-height: normal;
+    text-align: center;
+    background: #D091FF;
+    border-radius: 50px;
+    height: 34px;
+    padding: 8px 0;
+    text-transform: capitalize;
+}
+
+
+/* main banner */
+.services.mad.digital-marketing .main-banner .service-row .banner-wrapper .u-title h1 {
+    font-size: 60px;
+    font-weight: 600;
+    line-height: 120%;
+}
+
+
+/* tech-wrapper-global */
+.digital-marketing .tech--wrapper.global {
+    padding: 0;
+}
+
+
+/* counter wrapper */
+.digital-marketing .counter-wrapper .timer-wrap .time-col .time-title {
+    font-size: 14px;
+    line-height: 120%;
+}
+
+
+/* Services Grid Module */
+.services.digital-marketing .service-grid-wrapper .service--box.dm-one .service--title {
+    color: #ffffff;
+}
+
+
+/* fitness-structure salon-covers adc kdc con */
+.digital-marketing .fitness-structure.salon-covers.adc.kdc.con {
+    background-image: url("../images/product-images/digital-marketing/banner-6.webp");
+}
+
+.digital-marketing .fitness-structure .context-title {
+    color: #ffffff;
+    text-align: center;
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 125%;
+}
+
+.digital-marketing .fitness-structure .fitness-box {
+    max-width: 351.19px;
+    max-height: 320px;
+}
+
+.digital-marketing .fitness-structure .fitness-box p {
+    min-height: unset;
+}
+
+
+/* tech wrapper */
+/* ===== NEW WORK ADDED ===== */
+.digital-marketing .tech--wrapper .tech--bar .tech-clients ul{
+    gap: 20px;
+}
+
+
+/* .digital-marketing .technologies .jupiter {
+    max-width: 71.8px;
+    height: 71.8px;
+}
+
+.digital-marketing .technologies .jupiter img {
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.digital-marketing .technologies .xc-test {
+    max-width: 102.56px;
+    height: 102.56px;
+}
+
+.digital-marketing .technologies .xc-test img {
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.digital-marketing .technologies .vs-code {
+    max-width: 71.8px;
+    height: 71.52px;
+}
+
+.digital-marketing .technologies .vs-code img {
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.digital-marketing .technologies .react {
+    max-width: 71.8px;
+    height: 71.8px;
+}
+
+.digital-marketing .technologies .react img {
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.digital-marketing .technologies .swift {
+    max-width: 92.31px;
+    height: 81.02px;
+}
+
+.digital-marketing .technologies .swift img {
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.digital-marketing .technologies .java {
+    max-width: 138.56px;
+    height: 86.6px;
+}
+
+.digital-marketing .technologies .java img {
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+} */
+
+
+
+
+/* Process wrapper */
+.digital-marketing .process--wrapper .slider--teaser {
+    padding: 0 45px;
+    font-size: 45px;
+    max-width: 576px;
+    line-height: 55px;
+    font-weight: 600;
+}
+
+.mad.digital-marketing .process--wrapper .row .process--slider .owl-process .item .process-description {
+    margin: 10px 0;
+    font-size: 25px;
+    line-height: 125%;
+    font-weight: 400;
+    color: black;
+    opacity: 0.5;
+}
+
+.digital-marketing .process--wrapper .row .process--slider .owl-process .item {
+    margin: unset;
+}
+
+.digital-marketing .process--wrapper .owl-theme .owl-nav.disabled+.owl-dots {
+    transform: translateY(70px);
+    margin: unset;
+}
+
+.digital-marketing .process--wrapper .u-p-action.rs {
+    transform: translateY(-35px);
+    margin: unset;
+}
+
+/*  fitness-structure salon-covers  Industry section*/
+.digital-marketing .fitness-structure.salon-covers .u-p-action.rs.contact-btn {
+    transform: translateY(-90px);
+}
+
+
+/* Testimonial Wrapper */
+.digital-marketing .testimonial-wrapper .testimonial--content .tm-title h3 {
+    font-size: 36px;
+    line-height: 125%;
+    font-weight: 500;
+    max-width: 190px;
+}
+
+
+
+/* ============================= */
+
+/* ====== FOR RESPONSIVE ======= */
+
+/* ============================== */
+
+
+
+@media screen and (max-width: 1259.98px) {
+
+    /* DIGITAL-MARKETING-PAGE */
+
+    .digital-marketing .fitness-structure .fitness-box {
+        max-height: 330px;
+        margin: auto;
+    }
+
+    /* FOR CONTACT-US-PAGE */
+
+    .contact-popup .contact-wrapper .contact-content .contact-heading {
+        margin-bottom: 50px !important;
+    }
+
+    /* FOR CONTACT-POPUP-PAGE */
+
+    .contact-popup .modal.fade.show {
+        transform: scale(0.9);
+    }
+
+    .contact-popup .modal-content .modal-header {
+        padding: 0;
+    }
+
+    .contact-popup .modal-content {
+        margin-top: 65px;
+    }
+
+    .contact-popup .contact-wrapper .contact-content {
+        height: 340px;
+        padding: 40px 70px 0 25px;
+    }
+
+    .contact-popup .contact-wrapper .contact-content .contact-heading h1 {
+        font-size: 30px;
+    }
+
+    .contact-popup .contact-wrapper .contact-content .contact-description p {
+        font-size: 16px;
+    }
+
+    .contact-popup .contact-wrapper .main-row-wrapper {
+        margin-bottom: 30px;
+    }
+
+    .contact-popup .modal-content .modal-header .btn-close {
+        transform: translate(-15px, 10px);
+    }
+
+    .is-contact-page.contact-popup .contact-wrapper .contact-form .heading h3 {
+        margin-bottom: 39px;
+    }
+
+    .is-contact-page.contact-popup form .m-b {
+        margin-bottom: 25px;
+    }
+
+    /* FOR CONTACT-PAGE */
+    /* FOR SEO-PAGE */
+    /* FOR SEM-PAGE */
+    /* FOR SMM-PAGE */
+    /* FOR CONTENT-WRITING-PAGE */
+}
+
+@media screen and (max-width: 1023.98px) {
+
+    /* CONTACT-POPUP-PAGE */
+
+    .contact-popup .contact-wrapper .contact-content .contact-heading {
+        margin-bottom: 50px !important;
+    }
+
+    .contact-popup .contact-wrapper .contact-content .contact-heading h1 {
+        max-width: 100%;
+    }
+
+    .contact-popup .contact-wrapper .contact-content {
+        height: 385px;
+    }
+
+    /* DIGITAL-MARKETING-PAGE */
+
+    .digital-marketing .target-wrap .target-grid.row .col-12.d-flex .flex-fill {
+        width: 20%;
+    }
+
+    .digital-marketing .target-wrap .target-grid.row .col-12.d-flex {
+        gap: 0;
+    }
+
+    .digital-marketing .process--wrapper .row .process--slider {
+        padding: 0 40px;
+    }
+
+    .mad.digital-marketing .process--wrapper .row .process--slider .owl-process .item .process-description{
+        margin: auto;
+    }
+
+    .digital-marketing .process--wrapper .row .col-md-6.ps {
+        padding: 50px;
+    }
+
+    .digital-marketing .process--wrapper .owl-theme .owl-nav.disabled+.owl-dots {
+        margin: auto;
+    }
+
+    .digital-marketing .process--wrapper .u-p-action.rs {
+        margin: auto;
+    }
+
+    /* ===== NEW WORK ADDEDD ===== */
+    .digital-marketing .tech--wrapper .tech--bar .tech-clients ul{
+        gap: 10px;
+    }
+
+    /* FOR CONTACT-PAGE */
+    /* FOR CONTACT-US-PAGE */
+    /* FOR SEO-PAGE */
+    /* FOR SEM-PAGE */
+    /* FOR SMM-PAGE */
+    /* FOR CONTENT-WRITING-PAGE */
+
+}
+
+@media screen and (max-width: 991.98px) {
+
+    /* FOR CONTACT-PAGE */
+
+    .contact-sales-form-wrapper {
+        padding: 30px 0;
+    }
+
+    .contact-sales-form-wrapper .form-wrapper textarea {
+        min-height: 160px;
+    }
+
+    .contact-sales-form-wrapper .wrapper .clientstel .client-logo {
+        width: 25%;
+        margin: 5px 0;
+        max-width: 146px;
+    }
+
+    /* FOR CONTACT-US-PAGE */
+    .contact-sales-form-wrapper .content-module {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .contact-sales-form-wrapper .content-module .col-md-6 {
+        width: 100%;
+    }
+
+    .contact-sales-form-wrapper .row .wrapper {
+        max-width: 100%;
+    }
+
+    .contact-sales-form-wrapper .row .wrapper h2.main-heading {
+        max-width: 100%;
+        font-size: 40px;
+    }
+
+    .contact-sales-form-wrapper .wrapper .clientstel {
+        max-width: 100%;
+    }
+
+    .contact-sales-form-wrapper .form-wrapper .contact-form .row:first-child {
+        flex-direction: column;
+    }
+.contact-sales-form-wrapper .form-wrapper {
+
+    max-width: 600px;
+    margin: 30px auto;
+}
+.contact-sales-form-wrapper .form-wrapper input[type=submit]{
+    max-width: 100%;
+}
+    .contact-sales-form-wrapper .form-wrapper .contact-form .row:first-child .col-6 {
+        width: 100%;
+    }
+
+    .contact-sales-form-wrapper .row .wrapper p {
+        max-width: 100% !important;
+    }
+
+    .contact-us-form-wrapper {
+        padding: 30px 0;
+    }
+
+    .contact-us-form-wrapper .form-wrapper textarea {
+        min-height: 160px;
+    }
+
+    /* FOR DIGITAL MARKETING-PAGE */
+
+    .digital-marketing .technologies .main-heading {
+        text-align: center;
+        max-width: unset;
+    }
+
+    .digital-marketing .technologies .content-wrapper {
+        gap: 30px;
+    }
+
+    .digital-marketing .technologies .technologies-tools {
+        justify-content: center !important;
+    }
+
+    .ai.chatbot.digital-marketing .main-banner .banner-wrapper {
+        min-height: 145px;
+    }
+
+    .services.mad.digital-marketing .main-banner .service-row .banner-wrapper .u-title h1 {
+        font-size: 45px;
+    }
+
+    /* FOR CONTACT-POPUP-PAGE */
+
+    .contact-popup .modal-content {
+        margin-top: 25px;
+    }
+
+    .contact-popup .contact-wrapper .contact-content {
+        height: auto;
+        padding: 18px;
+    }
+
+    .contact-popup .contact-wrapper .contact-content .contact-heading h1 {
+        font-size: 30px;
+    }
+
+    .contact-popup .contact-wrapper .contact-content .contact-heading {
+        margin-bottom: 20px !important;
+    }
+
+    .contact-popup .contact-wrapper .contact-content .contact-description p {
+        font-size: 14px;
+    }
+
+    .contact-popup .modal-body .contact-wrapper .main-row-wrapper .column-wrapper-1 {
+        width: 100% !important;
+    }
+
+    .contact-popup .modal-body .contact-wrapper .main-row-wrapper .column-wrapper-2 {
+        width: 100% !important;
+    }
+
+    .contact-popup .contact-wrapper .main-row-wrapper {
+        gap: 25px;
+    }
+
+    .is-contact-page.contact-popup .contact-wrapper .contact-form .heading h3 {
+        margin-bottom: 20px;
+    }
+
+    .is-contact-page.contact-popup form .m-b {
+        margin-bottom: 20px;
+    }
+
+    .contact-popup .modal-content .modal-header .btn-close {
+        width: 50.37px;
+        height: 49.1px;
+        transform: translate(-15px, 10px);
+    }
+
+    .contact-popup .contact-wrapper .main-row-wrapper {
+        margin-bottom: 12px;
+    }
+
+    /* FOR SEO-PAGE */
+    /* FOR SEM-PAGE */
+    /* FOR SMM-PAGE */
+    /* FOR CONTENT WRITING-PAGE */
+}
+
+@media screen and (max-width: 809.98px) {
+
+    /* DIGITAL-MARKETING-PAGE */
+
+    .digital-marketing .technologies .technologies-tools {
+        flex-wrap: wrap;
+        width: 55%;
+    }
+
+    /* FOR CONTACT-PAGE */
+    /* FOR CONTACT-POPUP-PAGE */
+    /* FOR CONTACT-US-PAGE */
+    /* FOR SEO-PAGE */
+    /* FOR SEM-PAGE */
+    /* FOR SMM-PAGE */
+    /* FOR CONTENT-WRITING-PAGE */
+}
+
+@media screen and (max-width: 767.98px) {
+
+    /* FOR CONTACT-PAGE */
+
+    .contact-sales-form-wrapper .content-module {
+        gap: 30px;
+    }
+
+    .contact-sales-form-wrapper .row .wrapper {
+        max-width: 100%;
+    }
+
+    .contact-sales-form-wrapper .row .content-wrapper {
+        margin-bottom: 50px;
+    }
+
+    .contact-sales-form-wrapper .row .content-wrapper .main-heading {
+        max-width: 100%;
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .contact-sales-form-wrapper .row .content-wrapper .paragraph {
+        max-width: 100%;
+        font-size: 12px;
+        text-align: center;
+        margin-bottom: 32px;
+    }
+
+    .contact-sales-form-wrapper .row .content-wrapper .title {
+        max-width: 100%;
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .contact-sales-form-wrapper .wrapper .clientstel {
+        max-width: 100%;
+    }
+
+    .contact-sales-form-wrapper .client-mode {
+        gap: 40px;
+    }
+
+    /* for col-6 of contact-form */
+
+    .contact-sales-form-wrapper .form-wrapper {
+        max-width: 100%;
+    }
+
+    .contact-sales-form-wrapper .form-wrapper input[type=submit] {
+        max-width: 100%;
+    }
+
+    .contact-sales-form-wrapper .wrapper .clientstel .client-logo {
+        max-width: 150px;
+        margin: auto;
+    }
+
+    /* FOR CONTACT-US-PAGE */
+
+    .contact-us-form-wrapper .row .wrapper {
+        max-width: 100%;
+    }
+
+    /* for col-6 of contact-form */
+
+    .contact-us-form-wrapper .form-wrapper {
+        max-width: 100%;
+    }
+
+    .contact-us-form-wrapper .form-wrapper input[type=submit] {
+        max-width: 100%;
+    }
+
+
+    /* FOR CONTACT-POPUP-PAGE */
+
+    .contact-popup .contact-wrapper .main-row-wrapper {
+        gap: 35px;
+    }
+
+    .contact-popup .contact-wrapper .contact-content .contact-heading h1 {
+        text-align: start;
+        max-width: 100%;
+        margin: auto !important;
+    }
+
+    .contact-popup .contact-wrapper .contact-content .contact-description .group-content {
+        justify-content: unset;
+    }
+
+    .contact-popup .contact-wrapper .contact-content {
+        height: auto;
+        padding: 30px;
+    }
+
+    .is-contact-page.contact-popup .contact-wrapper .contact-form .heading h3 {
+        margin-bottom: 30px;
+    }
+
+    .is-contact-page.contact-popup form .submit-form .btn-submit {
+        max-width: unset;
+    }
+
+    .contact-popup .modal-content .modal-header .btn-close {
+        width: 45.37px;
+        height: 44.1px;
+    }
+
+    /* FOR DIGITAL MARKETING-PAGE */
+
+    .digital-marketing .fitness-structure .fitness-box {
+        max-width: 100%;
+    }
+
+    /* ===== NEW WORK ADDED ===== */
+    .game.digital-marketing .tech--wrapper .tech--bar .tech-clients ul li{
+        flex: 25%;
+    }
+
+    /* FOR SEO-PAGE */
+
+    .salon.seo .fitness-structure .fitness-box {
+        max-width: unset;
+    }
+
+    /* FOR SEM-PAGE */
+    /* FOR SMM-PAGE */
+    /* FOR CONTENT WRITING-PAGE */
+}
+
+@media screen and (max-width: 660.98px) {
+
+    /* CONTACT-PAGE */
+
+    .contact-sales-form-wrapper .wrapper .clientstel .client-logo {
+        width: 45%;
+    }
+
+    .contact-sales-form-wrapper .form-wrapper textarea {
+        min-height: 130px;
+    }
+
+    /* CONTACT-US-PAGE */
+    .contact-us-form-wrapper .form-wrapper textarea {
+        min-height: 130px;
+    }
+}
+
+@media screen and (max-width: 575.98px) {
+
+    /* CONTACT-POPUP-PAGE */
+
+    .contact-popup .modal-content .modal-header .btn-close {
+        width: 35.37px;
+        height: 34.1px;
+    }
+
+    .contact-popup .contact-wrapper .contact-content .contact-heading h1 {
+        font-size: 30px;
+    }
+
+    .is-contact-page.contact-popup form .m-b {
+        gap: 25px;
+    }
+
+    /* CONTACT-US-PAGE */
+
+    .contact-us-form-wrapper .counter-wrapper .timer-wrap {
+        gap: 35px;
+    }
+
+    .contact-us-form-wrapper .counter-wrapper .timer-wrap .time-col-4 {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .contact-us-form-wrapper .counter-wrapper .timer-wrap .time-col-4 .time-title {
+        max-width: unset;
+    }
+
+    
+    /* FOR DIGITAL-MARKETING-PAGE */
+
+    /* ===== NEW WORK ADDED ===== */
+    .game.digital-marketing .tech--wrapper .tech--bar .tech-clients ul li{
+        flex: 35%;
+    }
+
+    /* FOR CONTACT-PAGE */
+    /* FOR SEO-PAGE */
+    /* FOR SEM-PAGE */
+    /* FOR SMM-PAGE */
+    /* FOR CONTENT WRITING-PAGE */
+}
+
+@media screen and (max-width: 479.98px) {
+
+    /* CONTACT-PAGE */
+
+    .contact-sales-form-wrapper .client-mode {
+        gap: 60px;
+    }
+
+    .contact-sales-form-wrapper .wrapper .clientstel .client-logo {
+        width: 100%;
+    }
+
+    .contact-sales-form-wrapper .form-wrapper textarea {
+        min-height: 100px;
+    }
+
+
+    /* FOR CONTACT-US-PAGE */
+
+    .contact-us-form-wrapper .form-wrapper textarea {
+        min-height: 100px;
+    }
+
+
+    /* FOR SEO-PAGE */
+
+    .seo .tools-wrapper .container-wrapper .row:nth-child(2) .col-6 {
+        width: 100%;
+    }
+
+    /* FOR CONTACT-POPUP-PAGE */
+    /* FOR SEM-PAGE */
+    /* FOR SMM-PAGE */
+    /* FOR CONTENT-WRITING-PAGE */
+    /* FOR DIGITAL-MARKETING-PAGE */
+}
+
+
+
